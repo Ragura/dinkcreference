@@ -32,4 +32,9 @@ void raise(void)
 
 Note that there is no direct call of `stop_entire_game(0)`. It is automatically reset to 0 once the choice statement has finished.
 
-However, if stop is set to 0 from within DinkC, all current sprites will be drawn to the background, almost like a snapshot.
+<VersionInfo dink="" freedink=""yedink="">
+
+If stop is set to 0 from within DinkC, all current sprites will be drawn to the background, almost like a snapshot.
+
+</VersionInfo>
+
