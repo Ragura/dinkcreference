@@ -4,7 +4,7 @@
 
 <Prototype>int say(string dialogue[199], int active_sprite)</Prototype>
 
-`say()` will cause `active_sprite` to have the specified dialogue appear above it, and will return the active sprite number of the text sprite. The text sprite will live for at least 2700 milliseconds, or up to 72 milliseconds for every character, or until the player presses the space bar.
+`say()` will cause `active_sprite` to have the specified dialogue appear above it, and will return the active sprite number of the text sprite. The text sprite will live for at least 2700 milliseconds, or up to 77 milliseconds for every character.
 
 If the `active_sprite` was already talking, the old text will be erased (so they don't overlap).
 
